@@ -1,43 +1,45 @@
-Hi there, I'm Herik! 👋
+Hi there, I'm **Herik**! A passionate developer from Brazil dedicated to building robust, future-ready systems.
 
 <a href="mailto:dev.herik@gmail.com">
 <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
 </a>
 
-👨‍💻 About Me
+My professional journey is focused on bridging Full-Stack development (React, Python, Go) with Intelligent Systems Architecture. I am currently advancing my career toward becoming an AI Strategist, recognizing that the new value in development lies in architecting, orchestrating, and validating complex systems rather than merely producing code.
 
-I'm a passionate developer from Brazil, currently working as a Junior Developer and on track to graduate with a B.S. in Computer Science in 2026.
 
-My core philosophy is rooted in the principles of Clean Architecture and Clean Code. I believe in building software that is scalable, maintainable, and independent of specific frameworks or tools. I'm always striving to apply principles like SRP and OCP to create robust and high-quality solutions.
+### Core Philosophy & Architectural Focus
+I operate on a foundation of *Clean Architecture* and *Clean Code* principles
+- I strive to apply concepts like the *Single Responsibility Principle* (SRP) and the *Open/Closed Principle* (OCP) to create software that is scalable, maintainable, and independent of specific frameworks.
+- This *foundation* is a strategic advantage in the AI era, as the ability to structure and reason about complex systems is precisely the high-level skill that AI cannot replicate.
+- I also apply systems thinking to core infrastructure, leveraging concepts like the PACELC theorem to make informed trade-offs between Latency, Consistency, and Availability when designing distributed data solutions.
+### AI Engineering & Professional Impact
+As a Junior Developer, I have gained practical, production-level experience in high-demand areas, specializing in FastAPI, Python, and LLM Integration
+- AI-Powered Intranet (FastAPI/RAG): I re-architected a critical company Intranet (Python FastAPI backend, React/TypeScript frontend)
+- This system's core differentiator is a custom LLM agent that consults a Retrieval-Augmented Generation (RAG) knowledge base stored in a vector database.
+- Analytical AI Agent: I created an associated analytical agent that generates reports for the company's 7 branches by running queries against a SQL Server.
+- High-Impact Automation: I developed a critical Python automation solution that uses external APIs to filter truck loads and alerts managers to material deviations, operating on a tight 5-minute check interval.
+- Deployment: My projects are engineered for production, utilizing *Docker for containerization and deployment on a Linux server.
+- Future Focus: I am actively building complex AI agents using frameworks like Agno, preparing for the future shift toward directing multi-agent workflows.
+### Stack & Trajectory
+- Primary Backend: Python, Go, Java, Node.js, FastAPI (mastering async architecture for high-performance I/O).
+- Frontend/Mobile: React, TypeScript, Flutter/Dart (2+ years).
+- Goal: To complete my B.S. in Computer Science (2026), and transition into an AI Product Engineer role, where I combine deep architectural expertise with business acumen to own the entire lifecycle of intelligent products.
+- I speak Advanced/Fluent English
 
-    🎓 Graduating in Computer Science (2026) & previously graduated as an IT Technician.
+### Here are some of the technologies I'm proficient in and use regularly:
 
-    💼 Working as a Junior Developer, focusing on React and Python.
-
-    🤖 Building RPA solutions with OCR and creating AI agents using the Agno Framework.
-
-    📱 Developing personal and professional projects with Flutter for the past 2+ years.
-
-    🌐 Advanced English, continuously improving with native speakers.
-
-    🎯 Goal: To become a full-stack developer, leveraging my skills to build innovative products.
-
-🛠️ My Tech Stack
-
-Here are some of the technologies I'm proficient in and use regularly:
-
-Frontend & Mobile:
+- Frontend & Mobile:
 
 <p>
 <img src="https://img.shields.io/badge/ReactJS-%2361DAFB?style=for-the-badge&logo=react&logoColor=white" alt="React">
 <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
 <img src="https://img.shields.io/badge/Dart-0175C23F?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/TypeScript-F7DF1E?style=for-the-badge&logo=typescript&logoColor=black" alt="TypeScript">
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
 </p>
 
-Backend & AI:
+- Backend & AI:
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
@@ -46,20 +48,19 @@ Backend & AI:
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
 </p>
 
-State Management (Flutter):
+- State Management (Flutter):
 
 <p>
 <img src="https://img.shields.io/badge/Provider-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Provider">
 <img src="https://img.shields.io/badge/Riverpod-4A148C?style=for-the-badge&logo=flutter&logoColor=white" alt="Riverpod">
 </p>
 
-Tools & Platforms:
+- Tools & Platforms:
 
 <p>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase">
 </p>
 </p>
 
