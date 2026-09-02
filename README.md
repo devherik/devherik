@@ -1,8 +1,8 @@
-# Hi there, I'm Herik! 👋
+# Hi there, I'm Herik!
 
 **Software Engineer | Systems Architecture & AI Systems Engineering**
 
-Based in Brazil 🇧🇷, I am a Full-Stack Software Engineer dedicated to designing and building robust, scalable, and secure production systems. My core engineering domain bridges advanced backend architecture (Go, Python) with cutting-edge AI Agent Orchestration and Model Context Protocol (MCP) integrations.
+Based in Brazil, I am a Full-Stack Software Engineer dedicated to designing and building robust, scalable, and secure production systems. My core engineering domain bridges advanced backend architecture (Go, Python) with cutting-edge AI Agent Orchestration and Model Context Protocol (MCP) integrations.
 
 <p align="left">
   <a href="mailto:herikcolares@gmail.com">
@@ -15,7 +15,7 @@ Based in Brazil 🇧🇷, I am a Full-Stack Software Engineer dedicated to desig
 
 ---
 
-## 🏗️ Core Philosophy & Architectural Focus
+## Core Philosophy & Architectural Focus
 
 In the era of Generative AI, the true value of a software engineer lies in **architecting, orchestrating, and validating** resilient, framework-agnostic systems.
 
@@ -25,7 +25,7 @@ In the era of Generative AI, the true value of a software engineer lies in **arc
 
 ---
 
-## 🤖 AI Engineering, MCP & Agent Architecture
+## AI Engineering, MCP & Agent Architecture
 
 I design production-grade AI applications and autonomous multi-agent systems, focusing on framework-agnostic design patterns:
 
@@ -36,7 +36,7 @@ I design production-grade AI applications and autonomous multi-agent systems, fo
 
 ---
 
-## 🛠️ Tech Stack & Domain Expertise
+## Tech Stack & Domain Expertise
 
 | Area | Technologies & Concepts |
 |---|---|
@@ -51,7 +51,7 @@ I design production-grade AI applications and autonomous multi-agent systems, fo
 
 ---
 
-## 🚀 Technologies & Tools
+## Technologies & Tools
 
 <p align="left">
   <!-- Backend & AI -->
