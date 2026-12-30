@@ -21,10 +21,10 @@ I build backend systems and desktop tools in Go and Python, work with AI agent h
 
 ## How I Build
 
-- **Clear boundaries over clever abstractions.** I lean on Clean and Hexagonal Architecture so business rules stay decoupled from frameworks, databases, and LLM SDKs.
-- **Deterministic systems around non-deterministic models.** Models drift and fail; the software around them shouldn't. I focus on explicit loops, tool guardrails, approval gates, token budgets, and audit logs.
-- **FastMCP & enterprise integrations.** I have built HTTP-based FastMCP servers for analytical data with Entra ID (OAuth2), MariaDB-backed access checks, and fail-open audit logging.
-- **Interfaces deserve care too.** A screen is more than a JSON dump. I keep presentation separate from domain logic, account for empty/loading/error/edge states instead of only the happy path, and favor restrained typography and structure over generic UI templates.
+- **Plan first, ship in small steps.** When working with AI agents, I run a gated loop: plan, step list, test-first implementation, and human review before moving on. Target ≤ 200 changed lines per step; out-of-scope discoveries go to a parking lot instead of sneaking into the diff.
+- **Clear boundaries, simple defaults.** Clean and Hexagonal Architecture keep domain rules decoupled from frameworks and LLM SDKs. I default to no-ORM repositories, validate at system boundaries with Zod or Pydantic, and only add an interface when it earns its place.
+- **Deterministic systems around non-deterministic models.** Models drift and fail; the software around them shouldn't. I rely on structured outputs, explicit tool guardrails, approval gates, token budgets, and audit logs—including HTTP-based FastMCP servers with Entra ID (OAuth2) and MariaDB-backed access checks.
+- **Interfaces deserve care too.** A screen is more than a JSON dump. I keep presentation separate from domain logic, account for empty, loading, error, and edge states instead of only the happy path, and favor restrained typography over generic UI templates.
 
 ---
 
