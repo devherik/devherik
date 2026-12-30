@@ -1,80 +1,44 @@
-# Hi there, I'm Herik!
+# Herik Colares
 
-**Software Engineer | Systems Architecture & AI Systems Engineering**
+Software engineer based in Minas Gerais, Brazil. B.S. in Computer Science (2026).
 
-Based in Brazil, I am a Full-Stack Software Engineer dedicated to designing and building robust, scalable, and secure production systems. My core engineering domain bridges advanced backend architecture (Go, Python) with cutting-edge AI Agent Orchestration and Model Context Protocol (MCP) integrations.
+I build backend systems and desktop tools in Go and Python, work with AI agent harnesses and MCP servers, and care about how the frontend looks and behaves once the API works. Currently building at [Olive Labs](https://olivelabs.cloud).
 
-<p align="left">
-  <a href="mailto:herikcolares@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-  </a>
-  <a href="https://www.linkedin.com/in/herik-colares">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-</p>
+[dev.herik@gmail.com](mailto:dev.herik@gmail.com) · [LinkedIn](https://www.linkedin.com/in/herik-colares) · [Olive Labs](https://olivelabs.cloud)
 
 ---
 
-## Core Philosophy & Architectural Focus
+## Selected Work
 
-In the era of Generative AI, the true value of a software engineer lies in **architecting, orchestrating, and validating** resilient, framework-agnostic systems.
-
-- **Clean & Hexagonal Architecture:** I strictly enforce Clean Architecture, Hexagonal (Ports & Adapters) design, and SOLID principles to keep business domains decoupled from infrastructure and external LLM frameworks.
-- **Systems Thinking & Trade-offs:** I leverage system design theorems (like PACELC) to make data-driven trade-offs between Latency, Consistency, Availability, and Token/Cost Budgets.
-- **Engineering Over Hype:** AI models are non-deterministic; engineering surrounding them must be deterministic, auditable, and secure.
-
----
-
-## AI Engineering, MCP & Agent Architecture
-
-I design production-grade AI applications and autonomous multi-agent systems, focusing on framework-agnostic design patterns:
-
-- **Model Context Protocol (MCP) Servers:** Engineered high-maturity **FastMCP** enterprise servers exposing analytical data via secure HTTP (OAuth Entra ID, MariaDB Auth Gate, and fail-open audit logs).
-- **Framework-Agnostic Agent Patterns:** Expertise in building agent loop mechanics, strict guardrails, max iteration constraints, custom tool execution, and token/cost tracking.
-- **Go & Native AI Tooling:** Built **Folior (folior.io)** utilizing the Google GenAI SDK natively in Go, proving deep understanding of agent pipelines beyond Python frameworks.
-- **Agent Frameworks & RAG:** Hands-on experience with the **Agno Framework (AgentOS)**, multi-agent workflows, vector databases (**PgVector**, **ChromaDB**), and hybrid semantic retrieval.
+- **[Folior](https://folior.io)** — A quiet, AI-free writing desk for fiction writers in Portuguese. Built around human authorship, local encryption, sentence-rhythm metrics, and character/place notes anchored directly to the manuscript. No AI reads or writes inside the text.
+- **[jun](https://github.com/devherik/jun)** — Local-first desktop AI agent harness split into a Go sidecar daemon (`jun-daemon`) and a Flutter desktop client talking over loopback gRPC. Owns the ReAct loop, Gemini and Ollama calls, MCP server lifecycles, human-in-the-loop approvals, and SQLite FTS5 retrieval.
+- **[go-agent-test](https://github.com/devherik/go-agent-test)** — Native Go agent implementation using the Google GenAI SDK, structured around Clean Architecture, dependency inversion, and TDD with mocked infrastructure adapters.
+- **[frontend-react-showcase](https://github.com/devherik/frontend-react-showcase)** — React SPA demonstrating dual authentication (credentials and Microsoft SSO via MSAL), backend-validated sessions, hydration on reload, and route guards.
+- **[data-ingest-microsservice](https://github.com/devherik/data-ingest-microsservice)** — Python data ingestion and routing microservice with flexible JSON payloads, metadata enrichment, and Clean Architecture boundaries.
+- **[leet-code-go](https://github.com/devherik/leet-code-go)** — Ongoing workbench for algorithms, Go/Python concurrency primitives (`sync.RWMutex`, `WaitGroup`, `asyncio.Lock`), and design patterns.
 
 ---
 
-## Tech Stack & Domain Expertise
+## How I Build
 
-| Area | Technologies & Concepts |
+- **Plan first, ship in small steps.** When working with AI agents, I run a gated loop: plan, step list, test-first implementation, and human review before moving on. Target ≤ 200 changed lines per step; out-of-scope discoveries go to a parking lot instead of sneaking into the diff.
+- **Clear boundaries, simple defaults.** Clean and Hexagonal Architecture keep domain rules decoupled from frameworks and LLM SDKs. I default to no-ORM repositories, validate at system boundaries with Zod or Pydantic, and only add an interface when it earns its place.
+- **Deterministic systems around non-deterministic models.** Models drift and fail; the software around them shouldn't. I rely on structured outputs, explicit tool guardrails, approval gates, token budgets, and audit logs—including HTTP-based FastMCP servers with Entra ID (OAuth2) and MariaDB-backed access checks.
+- **Interfaces deserve care too.** A screen is more than a JSON dump. I keep presentation separate from domain logic, account for empty, loading, error, and edge states instead of only the happy path, and favor restrained typography over generic UI templates.
+
+---
+
+## Stack
+
+| Area | Tools |
 |---|---|
-| **Backend & Core** | Go (Gin, GenAI SDK), Python (FastAPI, FastMCP) |
-| **Frontend & Mobile** | React, Zustand, Zod, TypeScript, Flutter (Dart) |
-| **AI Architecture** | MCP, Agno Framework, Agent Guardrails & Loops, RAG, PgVector, ChromaDB |
-| **Databases** | PostgreSQL, SQL Server (pyodbc, raw SQL optimization), MariaDB |
-| **Infra & Security** | Docker, Docker Compose, Nginx, Linux (Ubuntu / Fedora), Azure AD (OAuth2 / Entra ID) |
-| **Languages** | Portuguese (Native), English (Advanced / Fluent) |
-
-**The Goal:** Completing my B.S. in Computer Science (2026) and advancing into an **AI Product Engineer / AI Strategist** role, combining backend architectural depth with enterprise-grade AI execution for global products.
+| Backend | Go (Gin, GenAI SDK), Python (FastAPI, FastMCP) |
+| Frontend & Desktop | React, TypeScript, Zustand, Zod, Flutter (Dart) |
+| AI & Retrieval | MCP, Agno, agent loops & guardrails, RAG, PgVector, ChromaDB, SQLite FTS5 |
+| Data | PostgreSQL, SQL Server (`pyodbc`, raw SQL), MariaDB, SQLite |
+| Infra & Auth | Docker, Docker Compose, Nginx, Linux (Ubuntu, Fedora), Entra ID (OAuth2) |
+| Spoken Languages | Portuguese (native), English (fluent) |
 
 ---
 
-## Technologies & Tools
-
-<p align="left">
-  <!-- Backend & AI -->
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/FastMCP-24292E?style=for-the-badge&logo=github&logoColor=white" alt="FastMCP">
-  <!-- Frontend -->
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
-  <!-- Databases & Infra -->
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx">
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=devherik&show_icons=true&theme=radical" alt="Herik's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devherik&layout=compact&theme=radical" alt="Top Languages" />
-</p>
+Open to conversations about backend architecture, AI product engineering, and developer tools. Reach me at [dev.herik@gmail.com](mailto:dev.herik@gmail.com).
